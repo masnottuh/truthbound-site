@@ -8,21 +8,21 @@ body{margin:0;color:var(--text);font:400 1.22rem/1.6 Cormorant,Georgia,serif;bac
 a{color:var(--hot);text-decoration-color:var(--line);text-underline-offset:3px}
 a:hover{text-decoration-color:var(--gold)}
 main{max-width:860px;margin:0 auto;padding:0 22px}
-.mark{fill:var(--gold);display:block}
+.mark{display:block;border-radius:50%}
 .label{font:500 .78rem/1.4 Cinzel,serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0 0 .9rem}
 .label.big{font-size:1.05rem;margin-bottom:1.6rem}
 .muted{color:var(--mut)}
 /* header */
 .top{display:flex;align-items:center;justify-content:space-between;max-width:1040px;margin:0 auto;padding:22px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--gold);font:400 .95rem Cinzel,serif;letter-spacing:.15em}
-.brand .mark{width:14px;height:22px}
+.brand .mark{width:26px;height:26px}
 .top nav{display:flex;gap:22px}
 .top nav a{font:400 .78rem Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--ivory);text-decoration:none;opacity:.8}
 .top nav a:hover{opacity:1;color:var(--gold)}
 body.links .top{display:none}
 /* hero */
 .hero,.links-head{text-align:center;padding:9vh 0 7vh}
-.hero .mark{width:50px;height:80px;margin:0 auto 34px}
+.hero .mark{width:120px;height:120px;margin:0 auto 34px}
 .wordmark{font:400 clamp(2.1rem,7vw,3.6rem)/1 Cinzel,serif;letter-spacing:.15em;color:var(--gold);margin:0 0 22px;padding-left:.15em}
 .wordmark.small{font-size:1.7rem;margin-bottom:12px}
 .lede{font-style:italic;font-size:1.45rem;color:var(--ivory);max-width:34ch;margin:0 auto;line-height:1.45}
@@ -47,7 +47,7 @@ section{margin:0 0 72px}
 /* links page */
 body.links main{max-width:520px}
 .links-head{padding:44px 0 26px}
-.links-head .mark{width:30px;height:48px;margin:0 auto 18px}
+.links-head .mark{width:84px;height:84px;margin:0 auto 18px}
 body.links .lede{font-size:1.15rem}
 .linklist{list-style:none;padding:0;margin:22px 0 48px;display:grid;gap:12px}
 .link{display:block;text-align:center;padding:15px 18px;border:1px solid var(--line);color:var(--ivory);text-decoration:none;font:400 .82rem/1.4 Cinzel,serif;letter-spacing:.12em;text-transform:uppercase;background:rgba(21,16,11,.6)}
