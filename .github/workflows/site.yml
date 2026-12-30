@@ -1,12 +1,12 @@
 name: Build and deploy the site
 
-# Rebuilds truthboundministry.com from site/ on every push and every hour.
-# The hourly run asks YouTube which longs are public, so a new film shows up by itself.
+# Rebuilds truthboundministry.com from site/ on every push and once a day (Sam 2026-12-30: daily is fine).
+# The daily run (9:30 AM PT, just after the usual 9 AM release) asks YouTube which longs are public, so a new film shows up by itself.
 on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 * * * *"
+    - cron: "30 17 * * *"
   workflow_dispatch:
 
 permissions:
